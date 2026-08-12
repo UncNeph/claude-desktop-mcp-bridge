@@ -10,7 +10,7 @@
 - **✅ Test Files**: Created test files for validation
 
 ### Current Configuration Location
-`C:\Users\techai\AppData\Roaming\Claude\claude_desktop_config.json`
+`C:\Users\you\AppData\Roaming\Claude\claude_desktop_config.json`
 
 **Backup available at**: `claude_desktop_config_backup.json`
 
@@ -36,7 +36,7 @@ After restart, you should see these new tools:
 3. `change_directory` - Change working directory
 
 ## 🧪 Test Files Ready
-Located at: `C:\Users\techai\claude-desktop-mcp-bridge\test-files\`
+Located at: `C:\Users\you\claude-desktop-mcp-bridge\test-files\`
 - `test-read.txt` - For testing read functionality
 - `test-edit.txt` - For testing edit functionality
 - `glob-test-1.js`, `glob-test-2.js`, `glob-test.py` - For testing glob search
@@ -46,13 +46,13 @@ Located at: `C:\Users\techai\claude-desktop-mcp-bridge\test-files\`
 ### Test 1: File Reading
 **Prompt for Claude Desktop**:
 ```
-Use read_file to read: C:/Users/techai/claude-desktop-mcp-bridge/test-files/test-read.txt
+Use read_file to read: C:/Users/you/claude-desktop-mcp-bridge/test-files/test-read.txt
 ```
 
 ### Test 2: Glob Search
 **Prompt for Claude Desktop**:
 ```
-Use glob_search to find all .js files in: C:/Users/techai/claude-desktop-mcp-bridge/test-files/ with pattern *.js
+Use glob_search to find all .js files in: C:/Users/you/claude-desktop-mcp-bridge/test-files/ with pattern *.js
 ```
 
 ### Test 3: Shell Command
@@ -64,7 +64,7 @@ Use run_command to execute: echo "Hello from MCP Bridge!"
 ### Test 4: Directory Operations
 **Prompt for Claude Desktop**:
 ```
-Use get_current_directory to show current directory, then change_directory to C:/Users/techai/claude-desktop-mcp-bridge and confirm with get_current_directory again
+Use get_current_directory to show current directory, then change_directory to C:/Users/you/claude-desktop-mcp-bridge and confirm with get_current_directory again
 ```
 
 ## 🔧 Troubleshooting
@@ -72,7 +72,7 @@ Use get_current_directory to show current directory, then change_directory to C:
 ### If Tools Don't Appear
 1. Check Claude Desktop completely restarted
 2. Look for error messages in Claude Desktop
-3. Run validation: `python C:/Users/techai/validate_config.py`
+3. Run validation: `python C:/Users/you/validate_config.py`
 
 ### If Commands Fail
 1. Check file paths use forward slashes: `/` not `\`
@@ -82,7 +82,7 @@ Use get_current_directory to show current directory, then change_directory to C:
 ### Quick Fix - Restore Backup
 If anything goes wrong:
 ```bash
-cp /c/Users/techai/AppData/Roaming/Claude/claude_desktop_config_backup.json /c/Users/techai/AppData/Roaming/Claude/claude_desktop_config.json
+cp /c/Users/you/AppData/Roaming/Claude/claude_desktop_config_backup.json /c/Users/you/AppData/Roaming/Claude/claude_desktop_config.json
 ```
 
 ## 🎉 Success Criteria
@@ -104,6 +104,6 @@ cp /c/Users/techai/AppData/Roaming/Claude/claude_desktop_config_backup.json /c/U
 | Config Validation | `validate_config.py` |
 | Server Test | `test-servers.cjs` |
 | Test Files | `test-files/` directory |
-| Config Backup | `C:\Users\techai\AppData\Roaming\Claude\claude_desktop_config_backup.json` |
+| Config Backup | `C:\Users\you\AppData\Roaming\Claude\claude_desktop_config_backup.json` |
 
 **Ready for testing! 🚀**

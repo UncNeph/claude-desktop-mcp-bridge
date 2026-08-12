@@ -2,24 +2,24 @@
 
 ## Current Status
 ✅ **Configuration Added**: MCP bridge servers added to Claude Desktop config at:
-`C:\Users\techai\AppData\Roaming\Claude\claude_desktop_config.json`
+`C:\Users\you\AppData\Roaming\Claude\claude_desktop_config.json`
 
 ✅ **Backup Created**: Original config backed up to:
-`C:\Users\techai\AppData\Roaming\Claude\claude_desktop_config_backup.json`
+`C:\Users\you\AppData\Roaming\Claude\claude_desktop_config_backup.json`
 
 ✅ **Test Files Created**: Test files available in:
-`C:\Users\techai\claude-desktop-mcp-bridge\test-files\`
+`C:\Users\you\claude-desktop-mcp-bridge\test-files\`
 
 ## Configuration Details
 
 ### filesystem-bridge
-- **Server Path**: `C:/Users/techai/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js`
-- **Allowed Paths**: `C:/Users/techai,C:/Users/techai/claude-desktop-mcp-bridge`
+- **Server Path**: `C:/Users/you/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js`
+- **Allowed Paths**: `C:/Users/you,C:/Users/you/claude-desktop-mcp-bridge`
 - **Read Only**: `false` (read/write enabled)
 - **Max File Size**: `10MB`
 
 ### shell-bridge
-- **Server Path**: `C:/Users/techai/claude-desktop-mcp-bridge/dist/shell-bridge/server.js`
+- **Server Path**: `C:/Users/you/claude-desktop-mcp-bridge/dist/shell-bridge/server.js`
 - **Timeout**: `30 seconds`
 - **Blocked Commands**: `rm,rmdir,del,format,fdisk,mkfs,dd,shutdown,reboot,taskkill,net`
 
@@ -51,7 +51,7 @@ In Claude Desktop, the following tools should now be available:
 **Prompt**:
 ```
 Use the read_file tool to read the contents of:
-C:/Users/techai/claude-desktop-mcp-bridge/test-files/test-read.txt
+C:/Users/you/claude-desktop-mcp-bridge/test-files/test-read.txt
 ```
 
 **Expected Result**: File contents should be displayed
@@ -60,7 +60,7 @@ C:/Users/techai/claude-desktop-mcp-bridge/test-files/test-read.txt
 **Prompt**:
 ```
 Use the write_file tool to create a new file at:
-C:/Users/techai/claude-desktop-mcp-bridge/test-files/new-test.txt
+C:/Users/you/claude-desktop-mcp-bridge/test-files/new-test.txt
 
 Content: "This file was created by Claude Desktop using the filesystem-bridge MCP server!"
 ```
@@ -71,7 +71,7 @@ Content: "This file was created by Claude Desktop using the filesystem-bridge MC
 **Prompt**:
 ```
 Use the edit_file tool to modify:
-C:/Users/techai/claude-desktop-mcp-bridge/test-files/test-edit.txt
+C:/Users/you/claude-desktop-mcp-bridge/test-files/test-edit.txt
 
 Find: "Replace this line with something else."
 Replace with: "This line was replaced by Claude Desktop!"
@@ -83,7 +83,7 @@ Replace with: "This line was replaced by Claude Desktop!"
 **Prompt**:
 ```
 Use the glob_search tool to find all JavaScript files in:
-C:/Users/techai/claude-desktop-mcp-bridge/test-files/
+C:/Users/you/claude-desktop-mcp-bridge/test-files/
 
 Pattern: *.js
 ```
@@ -104,7 +104,7 @@ Use the get_current_directory tool to show the current working directory.
 **Prompt**:
 ```
 Use the run_command tool to list files in the test directory:
-dir C:\Users\techai\claude-desktop-mcp-bridge\test-files
+dir C:\Users\you\claude-desktop-mcp-bridge\test-files
 ```
 
 **Expected Result**: Should list the test files we created
@@ -113,7 +113,7 @@ dir C:\Users\techai\claude-desktop-mcp-bridge\test-files
 **Prompt**:
 ```
 Use the change_directory tool to change to:
-C:/Users/techai/claude-desktop-mcp-bridge
+C:/Users/you/claude-desktop-mcp-bridge
 
 Then use get_current_directory to confirm the change.
 ```
@@ -146,17 +146,17 @@ Test that these MCP bridge tools work like Claude Code's equivalents:
 ### If Tools Don't Appear
 1. **Check config syntax**:
    ```bash
-   python C:/Users/techai/validate_config.py
+   python C:/Users/you/validate_config.py
    ```
 
 2. **Check server files exist**:
    ```bash
-   ls -la C:/Users/techai/claude-desktop-mcp-bridge/dist/*/server.js
+   ls -la C:/Users/you/claude-desktop-mcp-bridge/dist/*/server.js
    ```
 
 3. **Test server startup manually**:
    ```bash
-   node C:/Users/techai/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js
+   node C:/Users/you/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js
    ```
 
 ### If Permission Errors
@@ -174,7 +174,7 @@ Test that these MCP bridge tools work like Claude Code's equivalents:
 To remove the MCP bridge servers:
 1. Restore backup config:
    ```bash
-   cp /c/Users/techai/AppData/Roaming/Claude/claude_desktop_config_backup.json /c/Users/techai/AppData/Roaming/Claude/claude_desktop_config.json
+   cp /c/Users/you/AppData/Roaming/Claude/claude_desktop_config_backup.json /c/Users/you/AppData/Roaming/Claude/claude_desktop_config.json
    ```
 2. Restart Claude Desktop
 

@@ -87,7 +87,7 @@ const sampleConfig = {
       command: 'node',
       args: [`${normalizedProjectRoot}/dist/filesystem-bridge/server.js`],
       env: {
-        ALLOWED_PATHS: 'C:/Users/techai/projects,C:/Users/techai/Documents,C:/Users/techai/claude-skills',
+        ALLOWED_PATHS: 'C:/Users/you/projects,C:/Users/you/Documents,C:/Users/you/claude-skills',
         READ_ONLY: 'false',
         MAX_FILE_SIZE: '10485760'
       }

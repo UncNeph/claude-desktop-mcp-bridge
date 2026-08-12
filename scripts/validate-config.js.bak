@@ -219,7 +219,7 @@ function generateSampleConfig() {
         ],
         env: {
           ALLOWED_PATHS: platform === 'win32'
-            ? 'C:/Users/techai/projects,C:/Users/techai/Documents,C:/Users/techai/claude-skills'
+            ? 'C:/Users/you/projects,C:/Users/you/Documents,C:/Users/you/claude-skills'
             : '/Users/yourname/projects,/Users/yourname/Documents,/home/yourname/.claude/skills',
           READ_ONLY: 'false',
           MAX_FILE_SIZE: '10485760'

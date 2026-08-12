@@ -109,15 +109,15 @@ node ./dist/skills-bridge/server.js
   "mcpServers": {
     "filesystem-bridge": {
       "command": "node",
-      "args": ["C:/Users/techai/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js"],
+      "args": ["C:/Users/you/claude-desktop-mcp-bridge/dist/filesystem-bridge/server.js"],
       "env": {
-        "ALLOWED_PATHS": "C:/Users/techai/projects,C:/Users/techai/Documents",
+        "ALLOWED_PATHS": "C:/Users/you/projects,C:/Users/you/Documents",
         "READ_ONLY": "false"
       }
     },
     "shell-bridge": {
       "command": "node",
-      "args": ["C:/Users/techai/claude-desktop-mcp-bridge/dist/shell-bridge/server.js"],
+      "args": ["C:/Users/you/claude-desktop-mcp-bridge/dist/shell-bridge/server.js"],
       "env": {
         "TIMEOUT": "120000",
         "BLOCKED_COMMANDS": "rm,rmdir,del,format,fdisk"
@@ -125,7 +125,7 @@ node ./dist/skills-bridge/server.js
     },
     "skills-bridge": {
       "command": "node",
-      "args": ["C:/Users/techai/claude-desktop-mcp-bridge/dist/skills-bridge/server.js"],
+      "args": ["C:/Users/you/claude-desktop-mcp-bridge/dist/skills-bridge/server.js"],
       "env": {
         "SKILLS_PATH": "~/.claude/skills/"
       }

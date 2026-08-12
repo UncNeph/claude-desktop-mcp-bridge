@@ -17,7 +17,7 @@ async function testServer(serverPath, serverName) {
       env: {
         ...process.env,
         // Add default env vars
-        ALLOWED_PATHS: 'C:/Users/techai,C:/Users/techai/claude-desktop-mcp-bridge',
+        ALLOWED_PATHS: 'C:/Users/you,C:/Users/you/claude-desktop-mcp-bridge',
         READ_ONLY: 'false',
         MAX_FILE_SIZE: '10485760',
         TIMEOUT: '30000',
